@@ -1,0 +1,73 @@
+graph TD
+    Start([用户启动 Bot<br/>/start]) --> MainMenu[显示主菜单 Level 1<br/>8个主分类按钮]
+    
+    MainMenu --> Choice1{用户选择}
+    
+    Choice1 -->|🌍 海外城市| Overseas[显示海外地区 Level 2<br/>5个地区按钮]
+    Choice1 -->|🏙️ 一线城市| Tier1[显示一线城市 Level 2<br/>5个城市按钮]
+    Choice1 -->|🏘️ 二线城市| Tier2[显示二线城市 Level 2<br/>8个城市按钮]
+    Choice1 -->|🎯 特区海外| Special[显示特区城市 Level 2<br/>3个城市按钮]
+    Choice1 -->|💎 私人定制| CustomLink[直接跳转<br/>私人定制频道]
+    Choice1 -->|📢 公告评价| AnnLink[直接跳转<br/>公告评价频道]
+    Choice1 -->|🚪 官方入口| OfficialLink[直接跳转<br/>官方主频道]
+    Choice1 -->|ℹ️ 会员指南| GuideLink[直接跳转<br/>会员指南频道]
+    
+    Overseas --> OverseasChoice{用户选择地区}
+    OverseasChoice -->|🇺🇸 北美| NorthAmerica[显示北美城市 Level 3<br/>5个城市×多档位]
+    OverseasChoice -->|🇪🇺 欧洲| Europe[显示欧洲城市 Level 3<br/>4个城市×多档位]
+    OverseasChoice -->|🇦🇺 澳洲| Australia[显示澳洲城市 Level 3<br/>2个城市×多档位]
+    OverseasChoice -->|🇯🇵 日韩| JapanKorea[显示日韩城市 Level 3<br/>3个城市×多档位]
+    OverseasChoice -->|🌏 东南亚| SEAsia[显示东南亚城市 Level 3<br/>3个城市×多档位]
+    OverseasChoice -->|⬅️ 返回| MainMenu
+    
+    Tier1 --> Tier1Choice{用户选择城市}
+    Tier1Choice -->|北京| BeijingChannels[显示北京频道 Level 3<br/>4个价格档位]
+    Tier1Choice -->|上海| ShanghaiChannels[显示上海频道 Level 3<br/>5个价格档位]
+    Tier1Choice -->|深圳| ShenzhenChannels[显示深圳频道 Level 3<br/>3个价格档位]
+    Tier1Choice -->|杭州| HangzhouChannels[显示杭州频道 Level 3<br/>3个价格档位]
+    Tier1Choice -->|广州| GuangzhouChannels[显示广州频道 Level 3<br/>3个价格档位]
+    Tier1Choice -->|⬅️ 返回| MainMenu
+    
+    NorthAmerica --> NAChoice{用户选择城市}
+    NAChoice -->|纽约| NYChannels[显示纽约频道<br/>$1200/$1500/$2000/$3000]
+    NAChoice -->|洛杉矶| LAChannels[显示洛杉矶频道<br/>$1200/$1500/$2000]
+    NAChoice -->|旧金山| SFChannels[显示旧金山频道<br/>$1500/$2000/$3000]
+    NAChoice -->|⬅️ 返回| Overseas
+    
+    NYChannels --> NYPrice{用户选择档位}
+    NYPrice -->|纽约$1200| Jump1[跳转到 Telegram 频道]
+    NYPrice -->|纽约$1500| Jump2[跳转到 Telegram 频道]
+    NYPrice -->|纽约$2000| Jump3[跳转到 Telegram 频道]
+    NYPrice -->|纽约$3000| Jump4[跳转到 Telegram 频道]
+    NYPrice -->|⬅️ 返回| NorthAmerica
+    
+    BeijingChannels --> BJPrice{用户选择档位}
+    BJPrice -->|北京3k| Jump5[跳转到 Telegram 频道]
+    BJPrice -->|北京5k| Jump6[跳转到 Telegram 频道]
+    BJPrice -->|北京8k| Jump7[跳转到 Telegram 频道]
+    BJPrice -->|北京10k| Jump8[跳转到 Telegram 频道]
+    BJPrice -->|⬅️ 返回| Tier1
+    
+    Jump1 --> End([用户访问目标频道])
+    Jump2 --> End
+    Jump3 --> End
+    Jump4 --> End
+    Jump5 --> End
+    Jump6 --> End
+    Jump7 --> End
+    Jump8 --> End
+    CustomLink --> End
+    AnnLink --> End
+    OfficialLink --> End
+    GuideLink --> End
+    
+    style Start fill:#4caf50,color:#fff
+    style MainMenu fill:#2196f3,color:#fff
+    style End fill:#ff5722,color:#fff
+    style Overseas fill:#ff9800
+    style Tier1 fill:#ff9800
+    style Tier2 fill:#ff9800
+    style Special fill:#ff9800
+    style NorthAmerica fill:#ffc107
+    style NYChannels fill:#ffc107
+    style BeijingChannels fill:#ffc107

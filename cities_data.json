@@ -1,0 +1,423 @@
+{
+  "categories": {
+    "overseas": {
+      "name": "🌍 海外城市",
+      "emoji": "🌍",
+      "order": 1,
+      "regions": {
+        "north_america": {
+          "name": "🇺🇸 北美",
+          "emoji": "🇺🇸",
+          "order": 1,
+          "cities": {
+            "new_york": {
+              "name": "纽约",
+              "name_en": "New York",
+              "order": 1,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/ny_1200", "description": "纽约$1200档位"},
+                {"price": "1500", "url": "https://t.me/ny_1500", "description": "纽约$1500档位"},
+                {"price": "2000", "url": "https://t.me/ny_2000", "description": "纽约$2000档位"},
+                {"price": "3000", "url": "https://t.me/ny_3000", "description": "纽约$3000档位"}
+              ]
+            },
+            "los_angeles": {
+              "name": "洛杉矶",
+              "name_en": "Los Angeles",
+              "order": 2,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/la_1200", "description": "洛杉矶$1200档位"},
+                {"price": "1500", "url": "https://t.me/la_1500", "description": "洛杉矶$1500档位"},
+                {"price": "2000", "url": "https://t.me/la_2000", "description": "洛杉矶$2000档位"}
+              ]
+            },
+            "san_francisco": {
+              "name": "旧金山",
+              "name_en": "San Francisco",
+              "order": 3,
+              "channels": [
+                {"price": "1500", "url": "https://t.me/sf_1500", "description": "旧金山$1500档位"},
+                {"price": "2000", "url": "https://t.me/sf_2000", "description": "旧金山$2000档位"},
+                {"price": "3000", "url": "https://t.me/sf_3000", "description": "旧金山$3000档位"}
+              ]
+            },
+            "toronto": {
+              "name": "多伦多",
+              "name_en": "Toronto",
+              "order": 4,
+              "channels": [
+                {"price": "1000", "url": "https://t.me/toronto_1000", "description": "多伦多$1000档位"},
+                {"price": "1500", "url": "https://t.me/toronto_1500", "description": "多伦多$1500档位"}
+              ]
+            },
+            "vancouver": {
+              "name": "温哥华",
+              "name_en": "Vancouver",
+              "order": 5,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/van_1200", "description": "温哥华$1200档位"},
+                {"price": "1800", "url": "https://t.me/van_1800", "description": "温哥华$1800档位"}
+              ]
+            }
+          }
+        },
+        "europe": {
+          "name": "🇪🇺 欧洲",
+          "emoji": "🇪🇺",
+          "order": 2,
+          "cities": {
+            "london": {
+              "name": "伦敦",
+              "name_en": "London",
+              "order": 1,
+              "channels": [
+                {"price": "1500", "url": "https://t.me/london_1500", "description": "伦敦£1500档位"},
+                {"price": "2000", "url": "https://t.me/london_2000", "description": "伦敦£2000档位"},
+                {"price": "3000", "url": "https://t.me/london_3000", "description": "伦敦£3000档位"}
+              ]
+            },
+            "paris": {
+              "name": "巴黎",
+              "name_en": "Paris",
+              "order": 2,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/paris_1200", "description": "巴黎€1200档位"},
+                {"price": "1800", "url": "https://t.me/paris_1800", "description": "巴黎€1800档位"},
+                {"price": "2500", "url": "https://t.me/paris_2500", "description": "巴黎€2500档位"}
+              ]
+            },
+            "berlin": {
+              "name": "柏林",
+              "name_en": "Berlin",
+              "order": 3,
+              "channels": [
+                {"price": "1000", "url": "https://t.me/berlin_1000", "description": "柏林€1000档位"},
+                {"price": "1500", "url": "https://t.me/berlin_1500", "description": "柏林€1500档位"}
+              ]
+            },
+            "amsterdam": {
+              "name": "阿姆斯特丹",
+              "name_en": "Amsterdam",
+              "order": 4,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/ams_1200", "description": "阿姆斯特丹€1200档位"},
+                {"price": "1800", "url": "https://t.me/ams_1800", "description": "阿姆斯特丹€1800档位"}
+              ]
+            }
+          }
+        },
+        "australia": {
+          "name": "🇦🇺 澳洲",
+          "emoji": "🇦🇺",
+          "order": 3,
+          "cities": {
+            "sydney": {
+              "name": "悉尼",
+              "name_en": "Sydney",
+              "order": 1,
+              "channels": [
+                {"price": "1500", "url": "https://t.me/sydney_1500", "description": "悉尼A$1500档位"},
+                {"price": "2000", "url": "https://t.me/sydney_2000", "description": "悉尼A$2000档位"},
+                {"price": "3000", "url": "https://t.me/sydney_3000", "description": "悉尼A$3000档位"}
+              ]
+            },
+            "melbourne": {
+              "name": "墨尔本",
+              "name_en": "Melbourne",
+              "order": 2,
+              "channels": [
+                {"price": "1200", "url": "https://t.me/mel_1200", "description": "墨尔本A$1200档位"},
+                {"price": "1800", "url": "https://t.me/mel_1800", "description": "墨尔本A$1800档位"}
+              ]
+            }
+          }
+        },
+        "japan_korea": {
+          "name": "🇯🇵 日韩",
+          "emoji": "🇯🇵",
+          "order": 4,
+          "cities": {
+            "tokyo": {
+              "name": "东京",
+              "name_en": "Tokyo",
+              "order": 1,
+              "channels": [
+                {"price": "10万", "url": "https://t.me/tokyo_100k", "description": "东京¥10万档位"},
+                {"price": "15万", "url": "https://t.me/tokyo_150k", "description": "东京¥15万档位"},
+                {"price": "20万", "url": "https://t.me/tokyo_200k", "description": "东京¥20万档位"}
+              ]
+            },
+            "osaka": {
+              "name": "大阪",
+              "name_en": "Osaka",
+              "order": 2,
+              "channels": [
+                {"price": "8万", "url": "https://t.me/osaka_80k", "description": "大阪¥8万档位"},
+                {"price": "12万", "url": "https://t.me/osaka_120k", "description": "大阪¥12万档位"}
+              ]
+            },
+            "seoul": {
+              "name": "首尔",
+              "name_en": "Seoul",
+              "order": 3,
+              "channels": [
+                {"price": "100万", "url": "https://t.me/seoul_1m", "description": "首尔₩100万档位"},
+                {"price": "150万", "url": "https://t.me/seoul_15m", "description": "首尔₩150万档位"}
+              ]
+            }
+          }
+        },
+        "southeast_asia": {
+          "name": "🌏 东南亚",
+          "emoji": "🌏",
+          "order": 5,
+          "cities": {
+            "singapore": {
+              "name": "新加坡",
+              "name_en": "Singapore",
+              "order": 1,
+              "channels": [
+                {"price": "1500", "url": "https://t.me/sg_1500", "description": "新加坡S$1500档位"},
+                {"price": "2000", "url": "https://t.me/sg_2000", "description": "新加坡S$2000档位"},
+                {"price": "3000", "url": "https://t.me/sg_3000", "description": "新加坡S$3000档位"}
+              ]
+            },
+            "bangkok": {
+              "name": "曼谷",
+              "name_en": "Bangkok",
+              "order": 2,
+              "channels": [
+                {"price": "3万", "url": "https://t.me/bkk_30k", "description": "曼谷฿3万档位"},
+                {"price": "5万", "url": "https://t.me/bkk_50k", "description": "曼谷฿5万档位"}
+              ]
+            },
+            "kuala_lumpur": {
+              "name": "吉隆坡",
+              "name_en": "Kuala Lumpur",
+              "order": 3,
+              "channels": [
+                {"price": "3000", "url": "https://t.me/kl_3000", "description": "吉隆坡RM3000档位"},
+                {"price": "5000", "url": "https://t.me/kl_5000", "description": "吉隆坡RM5000档位"}
+              ]
+            }
+          }
+        }
+      }
+    },
+    "tier1": {
+      "name": "🏙️ 一线城市",
+      "emoji": "🏙️",
+      "order": 2,
+      "cities": {
+        "beijing": {
+          "name": "北京",
+          "name_en": "Beijing",
+          "order": 1,
+          "channels": [
+            {"price": "3k", "url": "https://t.me/bj_3k", "description": "北京3k档位"},
+            {"price": "5k", "url": "https://t.me/bj_5k", "description": "北京5k档位"},
+            {"price": "8k", "url": "https://t.me/bj_8k", "description": "北京8k档位"},
+            {"price": "10k", "url": "https://t.me/bj_10k", "description": "北京10k档位"}
+          ]
+        },
+        "shanghai": {
+          "name": "上海",
+          "name_en": "Shanghai",
+          "order": 2,
+          "channels": [
+            {"price": "3k", "url": "https://t.me/sh_3k", "description": "上海3k档位"},
+            {"price": "5k", "url": "https://t.me/sh_5k", "description": "上海5k档位"},
+            {"price": "8k", "url": "https://t.me/sh_8k", "description": "上海8k档位"},
+            {"price": "10k", "url": "https://t.me/sh_10k", "description": "上海10k档位"},
+            {"price": "15k", "url": "https://t.me/sh_15k", "description": "上海15k档位"}
+          ]
+        },
+        "shenzhen": {
+          "name": "深圳",
+          "name_en": "Shenzhen",
+          "order": 3,
+          "channels": [
+            {"price": "3k", "url": "https://t.me/sz_3k", "description": "深圳3k档位"},
+            {"price": "5k", "url": "https://t.me/sz_5k", "description": "深圳5k档位"},
+            {"price": "8k", "url": "https://t.me/sz_8k", "description": "深圳8k档位"}
+          ]
+        },
+        "hangzhou": {
+          "name": "杭州",
+          "name_en": "Hangzhou",
+          "order": 4,
+          "channels": [
+            {"price": "3k", "url": "https://t.me/hz_3k", "description": "杭州3k档位"},
+            {"price": "5k", "url": "https://t.me/hz_5k", "description": "杭州5k档位"},
+            {"price": "8k", "url": "https://t.me/hz_8k", "description": "杭州8k档位"}
+          ]
+        },
+        "guangzhou": {
+          "name": "广州",
+          "name_en": "Guangzhou",
+          "order": 5,
+          "channels": [
+            {"price": "3k", "url": "https://t.me/gz_3k", "description": "广州3k档位"},
+            {"price": "5k", "url": "https://t.me/gz_5k", "description": "广州5k档位"},
+            {"price": "8k", "url": "https://t.me/gz_8k", "description": "广州8k档位"}
+          ]
+        }
+      }
+    },
+    "tier2": {
+      "name": "🏘️ 二线城市",
+      "emoji": "🏘️",
+      "order": 3,
+      "cities": {
+        "chengdu": {
+          "name": "成都",
+          "name_en": "Chengdu",
+          "order": 1,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/cd_2k", "description": "成都2k档位"},
+            {"price": "3k", "url": "https://t.me/cd_3k", "description": "成都3k档位"},
+            {"price": "5k", "url": "https://t.me/cd_5k", "description": "成都5k档位"}
+          ]
+        },
+        "wuhan": {
+          "name": "武汉",
+          "name_en": "Wuhan",
+          "order": 2,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/wh_2k", "description": "武汉2k档位"},
+            {"price": "3k", "url": "https://t.me/wh_3k", "description": "武汉3k档位"},
+            {"price": "5k", "url": "https://t.me/wh_5k", "description": "武汉5k档位"}
+          ]
+        },
+        "xian": {
+          "name": "西安",
+          "name_en": "Xi'an",
+          "order": 3,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/xa_2k", "description": "西安2k档位"},
+            {"price": "3k", "url": "https://t.me/xa_3k", "description": "西安3k档位"}
+          ]
+        },
+        "nanjing": {
+          "name": "南京",
+          "name_en": "Nanjing",
+          "order": 4,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/nj_2k", "description": "南京2k档位"},
+            {"price": "3k", "url": "https://t.me/nj_3k", "description": "南京3k档位"},
+            {"price": "5k", "url": "https://t.me/nj_5k", "description": "南京5k档位"}
+          ]
+        },
+        "tianjin": {
+          "name": "天津",
+          "name_en": "Tianjin",
+          "order": 5,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/tj_2k", "description": "天津2k档位"},
+            {"price": "3k", "url": "https://t.me/tj_3k", "description": "天津3k档位"}
+          ]
+        },
+        "chongqing": {
+          "name": "重庆",
+          "name_en": "Chongqing",
+          "order": 6,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/cq_2k", "description": "重庆2k档位"},
+            {"price": "3k", "url": "https://t.me/cq_3k", "description": "重庆3k档位"},
+            {"price": "5k", "url": "https://t.me/cq_5k", "description": "重庆5k档位"}
+          ]
+        },
+        "suzhou": {
+          "name": "苏州",
+          "name_en": "Suzhou",
+          "order": 7,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/suz_2k", "description": "苏州2k档位"},
+            {"price": "3k", "url": "https://t.me/suz_3k", "description": "苏州3k档位"}
+          ]
+        },
+        "zhengzhou": {
+          "name": "郑州",
+          "name_en": "Zhengzhou",
+          "order": 8,
+          "channels": [
+            {"price": "2k", "url": "https://t.me/zz_2k", "description": "郑州2k档位"},
+            {"price": "3k", "url": "https://t.me/zz_3k", "description": "郑州3k档位"}
+          ]
+        }
+      }
+    },
+    "special_overseas": {
+      "name": "🎯 特区海外",
+      "emoji": "🎯",
+      "order": 4,
+      "cities": {
+        "hongkong": {
+          "name": "香港",
+          "name_en": "Hong Kong",
+          "order": 1,
+          "channels": [
+            {"price": "5k", "url": "https://t.me/hk_5k", "description": "香港HK$5k档位"},
+            {"price": "8k", "url": "https://t.me/hk_8k", "description": "香港HK$8k档位"},
+            {"price": "10k", "url": "https://t.me/hk_10k", "description": "香港HK$10k档位"}
+          ]
+        },
+        "macau": {
+          "name": "澳门",
+          "name_en": "Macau",
+          "order": 2,
+          "channels": [
+            {"price": "5k", "url": "https://t.me/mo_5k", "description": "澳门MOP5k档位"},
+            {"price": "8k", "url": "https://t.me/mo_8k", "description": "澳门MOP8k档位"}
+          ]
+        },
+        "taiwan": {
+          "name": "台湾",
+          "name_en": "Taiwan",
+          "order": 3,
+          "channels": [
+            {"price": "3万", "url": "https://t.me/tw_30k", "description": "台湾NT$3万档位"},
+            {"price": "5万", "url": "https://t.me/tw_50k", "description": "台湾NT$5万档位"}
+          ]
+        }
+      }
+    }
+  },
+  "special_sections": {
+    "custom": {
+      "name": "💎 私人定制",
+      "emoji": "💎",
+      "url": "https://t.me/custom_channel",
+      "description": "高端私人定制服务",
+      "order": 5
+    },
+    "announcements": {
+      "name": "📢 公告评价",
+      "emoji": "📢",
+      "url": "https://t.me/announcements",
+      "description": "官方公告和用户评价",
+      "order": 6
+    },
+    "official": {
+      "name": "🚪 官方入口",
+      "emoji": "🚪",
+      "url": "https://t.me/official",
+      "description": "官方主频道入口",
+      "order": 7
+    },
+    "guide": {
+      "name": "ℹ️ 会员指南",
+      "emoji": "ℹ️",
+      "url": "https://t.me/guide",
+      "description": "会员使用指南和常见问题",
+      "order": 8
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-01-13",
+    "total_cities": 35,
+    "total_channels": 120,
+    "supported_languages": ["zh-CN", "en-US"]
+  }
+}

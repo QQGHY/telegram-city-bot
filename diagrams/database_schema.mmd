@@ -1,0 +1,72 @@
+erDiagram
+    CATEGORIES ||--o{ REGIONS : contains
+    CATEGORIES ||--o{ CITIES : contains
+    REGIONS ||--o{ CITIES : contains
+    CITIES ||--o{ CHANNELS : has
+    SPECIAL_SECTIONS ||--|| LINKS : has
+    
+    CATEGORIES {
+        string category_id PK
+        string name
+        string emoji
+        int order
+        string type "overseas/tier1/tier2/special"
+    }
+    
+    REGIONS {
+        string region_id PK
+        string category_id FK
+        string name
+        string emoji
+        int order
+    }
+    
+    CITIES {
+        string city_id PK
+        string category_id FK
+        string region_id FK
+        string name
+        string name_en
+        int order
+    }
+    
+    CHANNELS {
+        string channel_id PK
+        string city_id FK
+        string price
+        string url
+        string description
+        boolean active
+    }
+    
+    SPECIAL_SECTIONS {
+        string section_id PK
+        string name
+        string emoji
+        int order
+        string type "custom/announcements/official/guide"
+    }
+    
+    LINKS {
+        string link_id PK
+        string section_id FK
+        string url
+        string description
+    }
+    
+    USER_STATES {
+        int user_id PK
+        string current_level
+        string current_category
+        string current_region
+        string current_city
+        datetime last_interaction
+    }
+    
+    NAVIGATION_HISTORY {
+        int history_id PK
+        int user_id FK
+        string action_type
+        string target
+        datetime timestamp
+    }

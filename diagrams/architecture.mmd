@@ -1,0 +1,60 @@
+graph TB
+    subgraph "用户层"
+        A[Telegram 用户]
+    end
+    
+    subgraph "Telegram 平台"
+        B[Telegram Bot API]
+    end
+    
+    subgraph "Bot 核心层"
+        C[Bot Core Handler]
+        C1[Command Handler<br/>/start /help]
+        C2[Callback Query Handler<br/>按钮点击处理]
+        C3[Message Handler<br/>用户消息处理]
+        
+        C --> C1
+        C --> C2
+        C --> C3
+    end
+    
+    subgraph "业务逻辑层"
+        D[Menu Navigation System]
+        D1[Level 1 Generator<br/>主菜单生成器]
+        D2[Level 2 Generator<br/>地区菜单生成器]
+        D3[Level 3 Generator<br/>城市频道生成器]
+        D4[Navigation State Manager<br/>导航状态管理]
+        
+        D --> D1
+        D --> D2
+        D --> D3
+        D --> D4
+    end
+    
+    subgraph "数据层"
+        E[Data Storage Layer]
+        E1[(cities.json<br/>城市数据库)]
+        E2[(Channel URL Mapping<br/>频道链接映射)]
+        E3[User State Cache<br/>用户状态缓存]
+        
+        E --> E1
+        E --> E2
+        E --> E3
+    end
+    
+    subgraph "外部服务"
+        F[Telegram Channels<br/>目标频道]
+    end
+    
+    A <-->|HTTPS| B
+    B <-->|Webhook/Long Polling| C
+    C --> D
+    D --> E
+    D -.->|跳转链接| F
+    
+    style A fill:#e1f5ff
+    style B fill:#fff4e1
+    style C fill:#f0f0f0
+    style D fill:#e8f5e9
+    style E fill:#fce4ec
+    style F fill:#f3e5f5
